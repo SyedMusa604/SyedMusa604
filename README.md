@@ -37,4 +37,4 @@
 
 - 🌐 **Portfolio:** [syedmusa.me](https://syedmusa.me)
 - 💼 **LinkedIn:** [linkedin.com/in/musafarrukh](https://www.linkedin.com/in/musafarrukh)
-- ✉️ **Email:** [contact@syedmusa.me](mailto:contact@syedmusa.me) *(or `syedmusa566@gmail.com`)*
+- ✉️ **Email:**  `syedmusa566@gmail.com`
