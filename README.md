@@ -1,31 +1,40 @@
-# 👋 Hi there, I’m Musa Farrukh
+# 👋 Hi there, I’m Syed Musa
 
-🎓 A passionate Computer Science student exploring the world of **Cybersecurity**, **Ethical Hacking**, and **Python Scripting**.
+**Lead IT & System Architect | Cybersecurity & SOC Engineer | Full-Stack Developer**
 
-🔐 Currently learning:
-- Offensive Security (TryHackMe, Hack The Box, Metasploit)
-- Python for cybersecurity tools and automation
-- Social Engineering and real-world attack simulation
+🎓 **2026 BSCS Graduate** bridging defensive security operations, malware analysis, and resilient full-stack system architecture. I design production web and desktop applications alongside threat detection, packet-level forensics, and security automation workflows.
 
-🧠 Recently completed:
-- **"Learn Ethical Hacking from Scratch"** (ZSecurity)
-- Building hands-on mini projects like a Leet Translator, Password Generator, and more.
+🌐 **Portfolio & Case Studies:** [syedmusa.me](https://syedmusa.me)
 
-💻 On a journey to:
-- Build and showcase my own custom hacking tools
-- Land my first role in a **SOC**, **Cybersecurity Analyst**, or **Junior Pentester** position
-- Continuously improve through open-source learning and real-world labs
+---
 
-🌱 Next up:
-- Mastering Python-based hacking tools
-- Completing social engineering training
-- Growing my personal cybersecurity brand on LinkedIn & GitHub
+### 🔐 Core Focus & Engineering Domains
 
-📬 Reach me at:
-- [LinkedIn](https://www.linkedin.com/in/musafarrukh)
-- Email: syedmusa566@gmail.com
+- **Defensive Security & SOC Operations:** Threat Detection, Incident Response, SIEM Fundamentals, Network Traffic Analysis (`Wireshark`, `Nmap`), and Vulnerability Assessment
+- **Malware Analysis & Threat Intelligence:** Static & Behavioral Analysis, Sandbox Workflows, IOC Enrichment, and Custom Threat Analysis Platforms
+- **System Architecture & Full-Stack Development:** End-to-end web and desktop systems built with `Next.js`, `TypeScript`, `Python`, `Tailwind CSS`, and `Linux/Windows` infrastructure
+- **Security Tooling & Automation:** Python scripting for reconnaissance, log parsing, security diagnostics, and workflow automation
 
-<!---
-SyedMusa604/SyedMusa604 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+### 🚀 Featured Work & Milestones
+
+- **Full-Stack Malware Analysis Platform (Capstone Build):** Architected a unified malware inspection system combining static/behavioral analysis with real-time threat intelligence feeds.
+- **Enterprise IT & System Architecture ([syedmusa.me](https://syedmusa.me)):** Engineered a high-performance portfolio and architecture showcase featuring structured JSON-LD (`ProfilePage`), authenticated DNS/email delivery (`SPF`, `DKIM`, `DMARC`), and real-time analytics.
+- **Hands-On Security Labs:** Active practitioner across `Kali Linux`, virtualized `Windows/Linux` enterprise lab environments, `TryHackMe`, and `Hack The Box`.
+
+---
+
+### 🎯 Current Focus
+
+- Preparing for **CompTIA Security+** certification
+- Architecting security-first full-stack applications and threat intelligence tooling
+- Open to **Cyber Security Engineer**, **SOC Analyst**, **Cyber Security Specialist**, and **System Architect** opportunities
+
+---
+
+### 📬 Connect With Me
+
+- 🌐 **Portfolio:** [syedmusa.me](https://syedmusa.me)
+- 💼 **LinkedIn:** [linkedin.com/in/musafarrukh](https://www.linkedin.com/in/musafarrukh)
+- ✉️ **Email:** [contact@syedmusa.me](mailto:contact@syedmusa.me) *(or `syedmusa566@gmail.com`)*
